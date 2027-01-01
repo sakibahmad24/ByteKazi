@@ -1,12 +1,12 @@
 {
  "slug": "ai-hallucination",
- "title": "AI কেন বানিয়ে কথা বলে?",
+ "title": "AI হ্যালুসিনেশন, এটা আসলে কী?",
  "approved": false,
  "layout": "ui",
  "theme": "default",
  "cover": {
-  "line": "সাবধান!",
-  "big": "AI ভুল বলে!",
+  "line": "এটা আসলে কী?",
+  "big": "AI হ্যালুসিনেশন",
   "hook": "না জানলেও বানিয়ে বলে কেন?"
  },
  "audio": {
