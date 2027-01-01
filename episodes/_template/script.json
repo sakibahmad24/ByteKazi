@@ -1,0 +1,15 @@
+{
+  "slug": "example-topic",
+  "title": "Topic-er nam, eta ashole ki?",
+  "approved": false,
+  "layout": "ui",
+  "theme": "default",
+  "cover": {"line": "ছোট লাইন", "big": "Topic", "hook": "হুক প্রশ্ন?"},
+  "audio": {"mode": "tts", "voice_id": "", "model_id": "eleven_multilingual_v2"},
+  "scenes": [
+    {"text": "প্রথম দৃশ্যের বাংলা বাক্য, এখানে হুক থাকবে।",
+     "chunks": ["প্রথম দৃশ্যের বাংলা বাক্য,", "এখানে হুক থাকবে।"]},
+    {"text": "এখানে ক্লড ডুয়েট নিয়ে কথা।",
+     "chunks": [{"say": "এখানে ক্লড ডুয়েট", "show": "এখানে Claude Duet"}, "নিয়ে কথা।"]}
+  ]
+}

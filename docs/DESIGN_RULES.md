@@ -1,0 +1,32 @@
+# ByteKazi rules learned from the channel owner (Sakib). Follow them on every episode.
+
+## Script
+- Bangla, ~2 minutes max, 9 to 12 scenes, ONE idea per scene, simple story-led flow, each scene connects to the next.
+- Explain it so a non-technical viewer gets it easily. If a scene feels complex, split it or simplify the example.
+- Deep research first. Facts must be current and neutral. The narration is CONFIDENT: no "source says / X did not publish / as far as known" lines. Put uncertain items out of the script or state them plainly as limits.
+- No myths/"sona kotha" unless asked. No fake characters unless the story needs them. If you use two characters give them simple Bengali names.
+- Neutral, not promotional. If the topic is an Anthropic product, say so once in the notes to the user.
+- No em-dashes anywhere (scripts, captions, on-screen text, messages). Simple friendly words.
+- TTS text: pure Bangla script; spell out acronyms and brand names phonetically (ডি এন এস, ক্লড ডুয়েট). Captions may show the Latin form through `{"say":...,"show":...}` chunks.
+- Hook first, open loop ("কিন্তু কীভাবে?"), end with ONE comment question, then "ভিডিওটা শেয়ার করুন, আর বাইটকাজিকে সাবস্ক্রাইব করুন".
+- Titles: "Topic-er nam, eta ashole ki?" style is fine; the owner picks the final title.
+
+## Visuals
+- Top-notch, clean, easy to understand. One main visual per scene; reveal pieces on the caption that says them.
+- Cover scene (ui layout): small line, BIG topic name, yellow hook question, "পুরো ভিডিও দেখুন", ByteKazi badge + wordmark near the bottom of the safe area.
+- Every episode has the ByteKazi badge watermark top-left inside the safe area (auto), fades at the outro.
+- Outro: comment question, then ByteKazi badge + three buttons: Like, Share, সাবস্ক্রাইব.
+- Safe area: x 65..1015, y 269..1248 (Facebook Reels UI covers the rest). Captions sit low (y 1085..1245).
+- Brand colors: Byte #FF4B4B, Kazi #22D3EE, dark navy backgrounds, warm yellow accents for hooks. Story theme "night" for narrative skits.
+- Never reproduce song lyrics or book passages on screen. Never draw real brand logos/characters yourself; use files the user supplied (assets/).
+- Depicting religious figures: silhouettes only, no faces; stay respectful.
+- If someone else's audio/clip is used the user is told about copyright once; do not lecture.
+
+## Quality gate (do not skip)
+1. `PREVIEW_ONLY=1 ./run.sh episodes/<slug>` then OPEN every `prev/sheet_*.jpg` image and look. Fix overlaps, clipped text, content outside the yellow safe box, empty halves.
+2. Only then run the full render. `tools/encode.sh` refuses stale or missing frames.
+3. Look at 3 full-size frames from the final render (start, middle, outro) before delivering.
+4. Caption sync: in `tts` mode it is exact. In `scenes`/`words` mode it is estimated; say so.
+
+## Post kit (fb-post-kit.txt)
+- Line 1 = the episode title + one emoji. Short body (2 lines max, plain, not hypey). One comment-bait question. "First comment: YouTube link". 5 relevant hashtags. YouTube Shorts title = title + " #Shorts".

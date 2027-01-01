@@ -1,0 +1,8 @@
+node_modules/
+episodes/*/frames/
+episodes/*/work/
+episodes/*/prev/
+episodes/*/index.html
+episodes/*/voiceover.mp3
+episodes/*/out/*.mp4
+.env
