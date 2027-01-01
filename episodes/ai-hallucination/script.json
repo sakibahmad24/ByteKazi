@@ -10,7 +10,7 @@
   "hook": "না জানলেও বানিয়ে বলে কেন?"
  },
  "audio": {
-  "mode": "tts",
+  "mode": "scenes",
   "voice_id": "",
   "model_id": "eleven_multilingual_v2"
  },
