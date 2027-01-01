@@ -31,7 +31,7 @@
   - Difficulty: medium-hard | Freshness: Nov 2025 theke, ektu purono
   - Risk: bKash outgoing status ar fee niye source gula mile na
   - https://www.dhakatribune.com/business/banks/393894/instant-bank-to-mfs-transfers-via-npsb-from
-- [ ] 6. AI keno bania kotha bole? (hallucination)
+- [x] 6. AI keno bania kotha bole? (hallucination)
   - Why care: onekei AI er uttor sotti dhore ney
   - Hook: AI na janleo eto confident keno?
   - Difficulty: easy (porikkhay andaje tick dewar analogy) | Freshness: evergreen, OpenAI paper Sept 2025
