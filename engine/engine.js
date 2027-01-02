@@ -108,7 +108,8 @@ window.__seek=function(t){
       sec.style.transform=`${tr} scale(${sc})`;
     }
     if(o.n>0&&t>=S-.0&&t<S+o.info.dur+.28)curScene=o;
-    o.els.forEach(el=>applyEl(el,lt));
+    /* v2 cover is complete from frame 0 (platforms may use it as the cover); loops keep moving */
+    o.els.forEach(el=>applyEl(el,V2&&o.n===0?lt+1:lt));
     o.hls.forEach(h=>{h.el.style.backgroundSize=`${eox(clamp((lt-h.t)/.6))*100}% .2em`;});
     o.counts.forEach(c=>{const d=c.el.dataset,u=eo3(clamp((lt-c.t)/parseFloat(d.cd||.9)));let v=Math.round(parseFloat(d.count)*u).toLocaleString('en-US');
       if(d.bn)v=v.replace(/\d/g,k=>'০১২৩৪৫৬৭৮৯'[k]); c.el.textContent=(d.pre||'')+v+(d.suf||'');});
@@ -138,6 +139,8 @@ window.__seek=function(t){
   }
   if(prog)prog.style.width=(clamp(t/D.total)*100)+'%';
   if(header&&D.headerFade!==false&&D.scenes.length){const L=D.scenes[D.scenes.length-1];const h0=L.sents&&L.sents.length?L.start+L.sents[L.sents.length-1].start-0.05:D.total-1.5;header.style.opacity=.6*(1-clamp((t-h0)/0.25));}
+  /* v2: no progress bar or corner badge on the cover */
+  if(V2&&D.cover>0){const k=clamp((t-D.cover)/.3); if(header)header.style.opacity=(parseFloat(header.style.opacity||.6))*k; if(prog)prog.parentElement.style.opacity=k;}
   o1.style.transform=`translate(${Math.sin(t*.25)*50}px,${Math.cos(t*.2)*40}px)`;
   o2.style.transform=`translate(${Math.cos(t*.22)*50}px,${Math.sin(t*.18)*40}px)`;
   pts.forEach(p=>{const y=((p.y-p.v*t)%1920+1920)%1920;p.d.style.transform=`translate(${p.x+Math.sin(t*.4+p.ph)*18}px,${y}px)`;p.d.style.opacity=p.o*(.6+.4*Math.sin(t*1.3+p.ph));});

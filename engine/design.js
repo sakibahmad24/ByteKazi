@@ -16,7 +16,7 @@ const DS=(()=>{
     ${A('spring',0.0,'left:405px;top:292px;width:270px;height:270px',orb(ic,270,C.cyan,.62),'data-d=".7" data-loop="float" data-amp="7"')}
     ${A('spring',0.15,'left:622px;top:280px',orb(badgeIcon,108,C.coral,.64),'data-d=".7" data-loop="wiggle" data-amp="4"')}
     ${A('rise',0.1,'left:0;top:588px;width:1080px;text-align:center',`<div class="ds-display" style="font-size:122px;white-space:nowrap">${title}</div>`,'data-d=".6"')}
-    ${A('rise',0.35,'left:0;top:925px;width:1080px;text-align:center',`<div class="ds-title" style="font-size:60px;color:${C.gold}">${hook}</div>`,'data-d=".6"')}
+    ${A('rise',0.35,'left:0;top:908px;width:1080px;text-align:center',`<div class="ds-title" style="font-size:76px;line-height:1.22;color:${C.gold}">${hook}</div>`,'data-d=".6"')}
     ${A('up',0.0,'left:0;top:1142px;width:1080px;display:flex;justify-content:center;align-items:center;gap:22px',`${badge(92)}<div style="font-family:INTER,HS,sans-serif;font-weight:800;font-size:70px;letter-spacing:-2px"><span class="r">Byte</span><span class="c">Kazi</span></div>`)}`;
   /* outro buttons row at local top */
   const buttons=(cap,top,off=0)=>[['heart','লাইক',C.coral],['paper-plane-tilt','শেয়ার',C.gold],['bell-ringing','সাবস্ক্রাইব',C.cyan]].map((b,i)=>A('spring',`${cap}+${(off+i*.14).toFixed(2)}`,`left:${105+i*290}px;top:${top}px;width:280px;height:118px`,
