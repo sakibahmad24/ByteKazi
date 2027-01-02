@@ -2,7 +2,7 @@
 // No placeholder boxes: a component stays invisible until its reveal.
 const {C,at,text,glass,orb,mark}=DS;
 
-SCN[0]={html:DS.cover({title:DATA.cover.big,hook:DATA.cover.hook,icon:'sparkle'})};
+SCN[0]={html:DS.cover({title:'টপিকের নাম',hook:'হুক প্রশ্ন?',icon:'sparkle'})};
 
 SCN[1]={html:`
   ${at('spring','c0',390,40,300,300,orb('lightbulb',300,C.gold,.6),'data-loop="float" data-amp="6"')}

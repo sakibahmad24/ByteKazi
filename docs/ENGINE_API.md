@@ -24,7 +24,7 @@ One episode = `episodes/<slug>/scenes.js`. It defines `SCN[0]` (cover, only if c
 - `glass(inner,tint,row)`, `paper(inner,row)` cards that fill their box. `orb(icon,size,color,ratio)`, `status(ok,size)`, `chip(html,color)`.
 - `icon(name,size,color,tone)`: any Phosphor duotone name. Write the name as a quoted string in scenes.js, build.py embeds only those.
 - `mark(html,t,color)` underline on cue. `count(to,{pre,suf,dur,bnd})` count-up.
-- `DS.cover({title,hook,icon,badgeIcon})`, `DS.buttons(caption,top,delay)`.
+- `DS.cover({title,hook,icon,badgeIcon})` (pass literal strings; `DATA.cover` is only the cover length in seconds), `DS.buttons(caption,top,delay)`.
 - Per scene: `SCN[n]={accent:C.mint, tr:'up'|'slide'|'zoom'|'wipe', html}`. Extra fx `spring`, `rise`; loop `glow`.
 
 ## A(fx, t, style, inner, extra)  -> animated element
