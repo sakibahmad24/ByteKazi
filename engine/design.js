@@ -23,7 +23,5 @@ const DS=(()=>{
     `<div style="width:280px;height:118px;border-radius:60px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:${i==2?38:46}px;font-weight:700;color:#0B1020;background:linear-gradient(170deg,color-mix(in srgb,${b[2]} 70%,#fff),${b[2]});box-shadow:0 18px 40px color-mix(in srgb,${b[2]} 40%,transparent),inset 0 2px 0 rgba(255,255,255,.5)">${icon(b[0],52,'#0B1020',.25)}${b[1]}</div>`,'data-d=".7"')).join('');
   /* solid status disc: reads clearly at phone size */
   const status=(ok,s=100)=>`<div style="width:${s}px;height:${s}px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,${ok?'#5EEAB0,#0FA968':'#FF8A8E,#E5333A'});border:3px solid rgba(255,255,255,.55);box-shadow:0 10px 30px ${ok?'rgba(16,185,129,.55)':'rgba(239,68,68,.55)'}">${icon(ok?'check':'x',s*.58,'#fff',.2)}</div>`;
-  /* dashed placeholder so a scene never starts half empty */
-  const ghost=(l,top,w,h,t=0.1,out=null)=>A('fade',t,`left:${l}px;top:${top}px;width:${w}px;height:${h}px;border-radius:40px;border:3px dashed rgba(199,210,254,.22);background:rgba(255,255,255,.018)`,'',out!=null?`data-out="${out}"`:'');
-  return {C,icon,status,ghost,at,text,glass,paper,orb,chip,mark,count,cover,buttons};
+  return {C,icon,status,at,text,glass,paper,orb,chip,mark,count,cover,buttons};
 })();
