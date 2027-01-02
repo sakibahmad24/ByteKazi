@@ -1,4 +1,6 @@
-AI হ্যালুসিনেশন, এটা আসলে কী? 🤖
+===== FACEBOOK =====
+
+AI হ্যালুসিনেশন, এটা আসলে কী? | What is AI Hallucination? 🤖
 
 AI না জানলেও জোর দিয়ে উত্তর বানিয়ে দিতে পারে। কেন, আর আপনি কী করবেন, দেখুন।
 
@@ -6,7 +8,29 @@ AI না জানলেও জোর দিয়ে উত্তর বান
 
 First comment: YouTube link
 
-#AI #হ্যালুসিনেশন #ByteKazi #বাংলা #প্রযুক্তি
+#AI #AIHallucination #ByteKazi #বাংলা #প্রযুক্তি
 
-YouTube Shorts title:
-AI হ্যালুসিনেশন, এটা আসলে কী? #Shorts
+
+===== YOUTUBE =====
+
+Title:
+AI হ্যালুসিনেশন কী? | Why Does AI Make Things Up? #Shorts
+
+Description:
+AI কখনো কখনো না জানলেও খুব জোর দিয়ে ভুল উত্তর বানিয়ে বলে। একে বলে AI হ্যালুসিনেশন। এই ভিডিওতে সহজ বাংলায় দেখুন কেন এমন হয়, আর আপনি কীভাবে সাবধান থাকবেন।
+
+AI can sometimes give a wrong answer with full confidence. This is called AI hallucination. Here is a simple explanation in Bangla: why it happens and how you can protect yourself.
+
+এই ভিডিওতে:
+• ভুয়া মামলা আর আদালতের ঘটনা
+• AI কেন আন্দাজ করে
+• সমাধান কী
+• আপনার তিনটা কাজ
+
+আপনাকে কখনো AI ভুল তথ্য দিয়েছে? কমেন্টে লিখুন।
+ভিডিওটা শেয়ার করুন, আর ByteKazi-কে সাবস্ক্রাইব করুন।
+
+#AIHallucination #AI #ByteKazi #বাংলা #Shorts
+
+Tags:
+AI hallucination, what is AI hallucination, why AI makes mistakes, AI bangla, AI explained in bangla, artificial intelligence, chatbot, AI হ্যালুসিনেশন, এআই, কৃত্রিম বুদ্ধিমত্তা, ByteKazi
