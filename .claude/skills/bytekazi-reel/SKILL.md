@@ -14,7 +14,7 @@ Follow docs/WORKFLOW.md. Summary:
 5. **Scenes.** Write `episodes/<slug>/scenes.js` with docs/ENGINE_API.md. Reveal visuals on the caption that says them (`cN`). New episodes use `"design":"v2"` and the `DS` helpers; copy patterns from `episodes/ai-hallucination/scenes.js`. No placeholder boxes before a reveal.
 6. **Preview loop.** `PREVIEW_ONLY=1 ./run.sh episodes/<slug>`; open each `prev/sheet_*.jpg`; fix overlaps, clipped text, anything outside the yellow safe box, empty halves. Repeat until clean.
 7. **Render.** `./run.sh episodes/<slug>`. Check 3 final frames.
-8. **Post kit.** `out/fb-post-kit.txt`: title + emoji, 2 short lines, one comment question, "First comment: YouTube link", 5 hashtags; YouTube Shorts title.
+8. **Post kit.** `out/fb-post-kit.txt`: Facebook section and YouTube section (title, description, tags), titles in Bangla and English. Format in docs/DESIGN_RULES.md.
 9. **Deliver.** `tools/publish_release.sh episodes/<slug>` or Drive connector. Tell the owner in 3 to 5 short Banglish lines what is ready, what is estimated, and any caveat.
 
 Never: draw real logos/characters, reproduce lyrics, add em-dashes, post anything, paste secrets.

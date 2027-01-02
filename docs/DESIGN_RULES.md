@@ -42,4 +42,8 @@
 4. Caption sync: in `tts` mode it is exact. In `scenes`/`words` mode it is estimated; say so.
 
 ## Post kit (fb-post-kit.txt)
-- Line 1 = the episode title + one emoji. Short body (2 lines max, plain, not hypey). One comment-bait question. "First comment: YouTube link". 5 relevant hashtags. YouTube Shorts title = title + " #Shorts".
+Two sections, `===== FACEBOOK =====` and `===== YOUTUBE =====`. Full example: `episodes/ai-hallucination/out/fb-post-kit.txt`.
+- Facebook: line 1 = Bangla title | English title + one emoji. Short body (2 lines max, plain, not hypey). One comment-bait question. "First comment: YouTube link". 5 relevant hashtags.
+- YouTube title: Bangla topic | English question + " #Shorts", under 100 characters.
+- YouTube description: short Bangla paragraph, short English paragraph, 3 to 4 bullet points of what is in the video, comment question, share/subscribe line, 5 hashtags.
+- YouTube tags: comma-separated, English and Bangla.
