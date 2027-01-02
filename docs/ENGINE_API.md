@@ -10,12 +10,22 @@ One episode = `episodes/<slug>/scenes.js`. It defines `SCN[0]` (cover, only if c
 
 ## Coordinates
 - Canvas 1080x1920. Facebook Reels safe area: x 65..1015, y 269..1248. Keep everything important inside it.
-- Captions live at y 1085..1245 (bottom aligned). Do not put content there.
+- Captions live at y 1085..1245 (v2: from y 1135). Do not put content there.
 - Scene box (design coordinates, origin = top-left of the scene box):
   - layout `ui`: 1080 x 983, rendered at scale .72 from y=372. Screen y = 372 + .72*y; screen x = 540 + .72*(x-540).
     Cards, phones, UI mockups, diagrams. Safe content: x 90..990, y 0..~900.
   - layout `story`: 1080 x 800, scale 1, top y=275. Screen y = 275 + y. Good for illustrations/characters. Content x 65..1015, y 0..800.
 - `SCN[0]` (cover) is full frame 1080x1920 in real pixels.
+
+## Design system v2 (default for new episodes)
+`"design": "v2"` in script.json. Scene box is 1080 x 730, scale 1, top y=340. Rules in DESIGN_RULES.md. Worked example: `episodes/ai-hallucination/scenes.js`.
+- `const {C,icon,status,at,text,glass,paper,orb,chip,mark,count}=DS;`
+- `at(fx,t,left,top,w,h,inner,extra)` absolute animated box (w,h may be 0). `text(fx,t,top,html,cls,style,extra)` centered full-width text.
+- `glass(inner,tint,row)`, `paper(inner,row)` cards that fill their box. `orb(icon,size,color,ratio)`, `status(ok,size)`, `chip(html,color)`.
+- `icon(name,size,color,tone)`: any Phosphor duotone name. Write the name as a quoted string in scenes.js, build.py embeds only those.
+- `mark(html,t,color)` underline on cue. `count(to,{pre,suf,dur,bnd})` count-up.
+- `DS.cover({title,hook,icon,badgeIcon})`, `DS.buttons(caption,top,delay)`.
+- Per scene: `SCN[n]={accent:C.mint, tr:'up'|'slide'|'zoom'|'wipe', html}`. Extra fx `spring`, `rise`; loop `glow`.
 
 ## A(fx, t, style, inner, extra)  -> animated element
 `A('pop','c2','left:100px;top:200px',`<div>...</div>`,'data-loop="float" data-amp="4"')`

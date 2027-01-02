@@ -1,13 +1,15 @@
-// Template: one SCN entry per script scene. See docs/ENGINE_API.md.
-SCN[0]={html:`
-  ${A('fade',0,'left:0;top:0;width:1080px;height:1920px','<div style="width:1080px;height:1920px"></div>')}
-  ${A('up',0.2,'left:0;top:560px;width:1080px;text-align:center;font-size:120px;font-weight:700;color:#fff',DATA.cover.big)}
-  ${A('up',0.5,'left:60px;top:800px;width:960px;text-align:center;font-size:56px;font-weight:700;color:#FFD84D',DATA.cover.hook)}
-`};
+// Template (design system v2): one SCN entry per script scene. See docs/ENGINE_API.md.
+// No placeholder boxes: a component stays invisible until its reveal.
+const {C,at,text,glass,orb,mark}=DS;
+
+SCN[0]={html:DS.cover({title:DATA.cover.big,hook:DATA.cover.hook,icon:'sparkle'})};
+
 SCN[1]={html:`
-  ${A('pop','c0','left:340px;top:140px',I('spark',400,'#22D3EE',1.6))}
-  ${A('up','c1','left:90px;top:620px;width:900px;text-align:center;font-size:64px;font-weight:700;color:#fff','মূল কথা')}
+  ${at('spring','c0',390,40,300,300,orb('lightbulb',300,C.gold,.6),'data-loop="float" data-amp="6"')}
+  ${text('rise','c1',430,`${mark('মূল কথা','c1+.3')}`,'ds-title')}
 `};
-SCN[2]={html:`
-  ${A('pop','c0','left:340px;top:140px',I('chat',400,'#FF4B4B',1.6))}
+
+SCN[2]={accent:C.cyan,html:`
+  ${text('rise','c0',40,'ক্লড ডুয়েট','ds-title')}
+  ${at('up','c1',115,220,850,200,glass(`${orb('chat-circle-dots',130,C.cyan,.62)}<div class="ds-body">নিয়ে কথা</div>`,C.cyan,true))}
 `};

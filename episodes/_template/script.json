@@ -3,6 +3,7 @@
   "title": "Topic-er nam, eta ashole ki?",
   "approved": false,
   "layout": "ui",
+  "design": "v2",
   "theme": "default",
   "cover": {"line": "ছোট লাইন", "big": "Topic", "hook": "হুক প্রশ্ন?"},
   "audio": {"mode": "tts", "voice_id": "", "model_id": "eleven_multilingual_v2"},
