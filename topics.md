@@ -1,2 +1,64 @@
 # Topic queue. Claude appends ideas here (routine 0). Mark your pick with [x].
-- [ ] 
+
+## 2027-01-01
+- [ ] 1. AI voice clone scam: chena manusher gola, kintu manush ta na (RECOMMENDED)
+  - Why care: taka chaoa phone call je karo kache ashte pare
+  - Hook: Ammur gola shunlen, taka pathaben?
+  - Difficulty: easy | Freshness: BD te 2026 e MP der naam e voice clone fraud er khobor
+  - Risk: protiti ghotona forensic e proven na, tai nirdisto case er naam na neoa
+  - https://oecd.ai/en/incidents/2026-09-10-d2d9
+  - https://campaign.thedailystar.net/voice-cloning-fraud/
+- [ ] 2. Tower chara mobile: phone soja satellite e connect (Direct to Cell)
+  - Why care: haor, char, shagor, bonna te network
+  - Hook: Matha-r upor 500 km dure tower, phone seta dhore kivabe?
+  - Difficulty: medium | Freshness: BTRC Sept 2026 e limited approval
+  - Risk: Banglalink er service (GP competitor), brand chara generic rakhte hobe. Commercial launch confirm hoyni
+  - https://www.thedailystar.net/business/news/banglalink-gets-approval-limited-starlink-service-4281921
+- [ ] 3. Message bairey na pathiye WhatsApp kivabe scam dhore? (on-device AI)
+  - Why care: unknown number er job/lottery message
+  - Hook: Apnar chat keu porte pare na, tahole scam dhorlo ke?
+  - Difficulty: easy-medium | Freshness: Dec 2026
+  - Risk: age English deshe rollout, Bangla support ekhono nai
+  - https://www.androidheadlines.com/2026/12/whatsapp-scam-alert-on-device-feature.html
+- [ ] 4. AI agent ki? Chatbot uttor dey, agent kaaj kore
+  - Why care: Messenger er moto app e agent ashche
+  - Hook: AI ke bollen "ticket kete dao", tarpor ki hoy?
+  - Difficulty: medium | Freshness: Meta Muse, Dec 2026 (publish er age primary source check)
+  - Risk: brand-promo shonate pare, BD availability verify kora hoyni
+- [ ] 5. bKash, Nagad, bank: ek jaygar taka arek jaygay jay kivabe? (NPSB)
+  - Why care: protidin er taka pathano
+  - Hook: Taka ki shotti ek app theke arek app e ure jay?
+  - Difficulty: medium-hard | Freshness: Nov 2025 theke, ektu purono
+  - Risk: bKash outgoing status ar fee niye source gula mile na
+  - https://www.dhakatribune.com/business/banks/393894/instant-bank-to-mfs-transfers-via-npsb-from
+- [x] 6. AI keno bania kotha bole? (hallucination)
+  - Why care: onekei AI er uttor sotti dhore ney
+  - Hook: AI na janleo eto confident keno?
+  - Difficulty: easy (porikkhay andaje tick dewar analogy) | Freshness: evergreen, OpenAI paper Sept 2025
+  - Risk: ek company r research, neutral bhabe bola
+  - https://openai.com/index/why-language-models-hallucinate/
+- [ ] 7. Internet ashe sagorer niche diye: submarine cable
+  - Why care: cable repair hole net slow hoy
+  - Hook: Apnar video ta ki satellite theke ashe? Na.
+  - Difficulty: easy | Freshness: April 2026 SMW5 repair
+  - Risk: purono ghotona ke notun bole dekhano jabe na
+  - https://www.thedailystar.net/business/news/submarine-cable-maintenance-may-slow-bangladeshs-internet-4-days-april-9-4146761
+- [ ] 8. Bangla QR: ek code, sob bank ar wallet
+  - Why care: dokane payment protidin
+  - Hook: Ek ta QR, onek app, taka thik jaygay jay kivabe?
+  - Difficulty: medium | Freshness: 1 July 2026 theke merchant der jonno mandatory
+  - Risk: merchant fee niye source mile na, fee ullekh na kora
+  - https://en.prothomalo.com/business/local/h5dlqaen8x
+  - https://www.thedailystar.net/business/news/banks-mfs-providers-asked-adopt-bangla-qr-june-or-face-penalties-4141576
+- [ ] 9. Passkey: password chara login
+  - Why care: password bhule jawa ar churi
+  - Hook: Password nai, tahole account tala dey ke?
+  - Difficulty: medium (tala-chabi analogy) | Freshness: 2026 FIDO report
+  - Risk: adoption number gula FIDO r nijer
+  - https://fidoalliance.org/passkey-index-2026/
+- [ ] 10. AI ke ekta proshno korle koto bijli khoroch hoy?
+  - Why care: data center er bijli ar pani
+  - Hook: Apnar ek ta proshno-r jonno dure ekta building gorom hoy
+  - Difficulty: medium | Freshness: IEA 2026 report
+  - Risk: per-query number niye motobhed, verify chara number na bola
+  - https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary

@@ -11,7 +11,7 @@ Follow docs/WORKFLOW.md. Summary:
 2. **Research (Path A).** Web search 6+ queries, primary sources, current facts. Write `brief.md` (facts + URLs + uncertainties).
 3. **Script.** `episodes/<slug>/script.json` (see `episodes/_template/script.json`). 9 to 12 scenes, ~110 to 125 s spoken, one idea per scene, hook first, one comment question at the end, then share/subscribe line. Chunks = caption pieces, 3 to 7 words each. Use `{"say","show"}` chunks for Latin names. Rules in docs/DESIGN_RULES.md. Set `approved:false` and stop for the owner (Path A). Path B: no gate needed, the audio is the owner's.
 4. **Audio + timing.** `python3 tools/tts_elevenlabs.py episodes/<slug>` (Path A) or `python3 tools/scribe.py episodes/<slug>` (Path B), then `python3 tools/make_data.py episodes/<slug> --mode tts|words|scenes`.
-5. **Scenes.** Write `episodes/<slug>/scenes.js` with docs/ENGINE_API.md. Reveal visuals on the caption that says them (`cN`). Copy patterns from `examples/`.
+5. **Scenes.** Write `episodes/<slug>/scenes.js` with docs/ENGINE_API.md. Reveal visuals on the caption that says them (`cN`). New episodes use `"design":"v2"` and the `DS` helpers; copy patterns from `episodes/ai-hallucination/scenes.js`. No placeholder boxes before a reveal.
 6. **Preview loop.** `PREVIEW_ONLY=1 ./run.sh episodes/<slug>`; open each `prev/sheet_*.jpg`; fix overlaps, clipped text, anything outside the yellow safe box, empty halves. Repeat until clean.
 7. **Render.** `./run.sh episodes/<slug>`. Check 3 final frames.
 8. **Post kit.** `out/fb-post-kit.txt`: title + emoji, 2 short lines, one comment question, "First comment: YouTube link", 5 hashtags; YouTube Shorts title.
