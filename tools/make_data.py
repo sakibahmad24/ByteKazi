@@ -19,7 +19,7 @@ mode=S.get('audio',{}).get('mode','tts')
 if '--mode' in sys.argv: mode=sys.argv[sys.argv.index('--mode')+1]
 GAP=0.28; TAIL=0.8
 has_cover=S.get('cover',S.get('layout','ui')!='story'); COVER=2.4 if has_cover else 0.0
-LAYOUTS={'ui':{'scale':.72,'top':372,'height':983},'story':{'scale':1,'top':275,'height':800}}
+LAYOUTS={'ui':{'scale':.72,'top':372,'height':983},'story':{'scale':1,'top':275,'height':800},'v2':{'scale':1,'top':340,'height':730}}
 def sh(*a): return subprocess.run(a,capture_output=True,text=True)
 def dur(f): return float(sh('ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f).stdout.strip())
 def nows(s): return re.sub(r'\s+','',s)
@@ -131,7 +131,11 @@ if mode in ('tts','scenes'):
             st=al['character_start_times_seconds']; en=al['character_end_times_seconds']
             caps=[]
             for c,(a,b) in zip(sc['_show'],chunk_spans(sc['text'],sc['_say'])):
-                caps.append({'t0':st[min(a,len(st)-1)],'t1':en[min(b,len(en)-1)]+0.05,'text':c})
+                cap={'t0':st[min(a,len(st)-1)],'t1':en[min(b,len(en)-1)]+0.05,'text':c}
+                # exact per-word start times for caption highlight (only when shown words map 1:1 to spoken words)
+                spoken=[m.start() for m in re.finditer(r'\S+',sc['text'][a:b+1])]
+                if len(spoken)==len(c.split()): cap['w']=[round(st[min(a+p,len(st)-1)],3) for p in spoken]
+                caps.append(cap)
             ss,se=caps[0]['t0'],caps[-1]['t1']
         else:
             P=silences(w); ss=P[0][1] if P and P[0][0]<0.05 else 0.0
@@ -197,7 +201,8 @@ else:  # words
 if mode=='words':
     if len(scenes)!=len(S['scenes']): print('WARNING: some scenes had no matched words',file=sys.stderr)
 sh('ffmpeg','-y','-loglevel','error','-i',f'{ep}/work/raw.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-ar','44100','-b:a','192k',f'{ep}/voiceover.mp3')
-D={'cover':COVER,'total':round(total,3),'layout':LAYOUTS.get(S.get('layout','ui'),LAYOUTS['ui']),'theme':S.get('theme','night' if S.get('layout')=='story' else 'default'),
+V2=S.get('design')=='v2'
+D={'design':S.get('design',''),'cover':COVER,'total':round(total,3),'layout':LAYOUTS['v2'] if V2 else LAYOUTS.get(S.get('layout','ui'),LAYOUTS['ui']),'theme':S.get('theme','night' if S.get('layout')=='story' else 'default'),
    'brand':S.get('brand',S.get('layout','ui')!='story'),'title':S.get('title',''),'scenes':scenes}
 json.dump(D,open(f'{ep}/data.json','w'),ensure_ascii=False,indent=1)
 print('data.json ok: %d scenes, total %.2fs (mode %s)'%(len(scenes),total,mode))
