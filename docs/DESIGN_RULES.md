@@ -33,7 +33,7 @@
 - NO placeholders: never show empty or dashed boxes where a component will appear later. A component is not visible until its reveal. A partly filled screen before the reveal is fine.
 - Subtitles: 46px, box top y=1135, current word highlighted. A two-line subtitle ends a little below the safe area (about y 1290); the owner chose this. Keep chunks short so most stay on one line.
 - In the preview sheets the subtitle can look cut off at the bottom of each cell (the sheet is cropped). Judge subtitles on a full-size frame.
-- Outro: `DS.buttons`. Cover: `DS.cover`.
+- Outro: `DS.buttons`. Cover: `DS.cover` (complete from the first frame, no progress bar or corner badge, hook 76px; keep the hook to two short lines).
 
 ## Quality gate (do not skip)
 1. `PREVIEW_ONLY=1 ./run.sh episodes/<slug>` then OPEN every `prev/sheet_*.jpg` image and look. Fix overlaps, clipped text, content outside the yellow safe box, empty halves.
